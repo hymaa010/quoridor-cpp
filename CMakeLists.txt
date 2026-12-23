@@ -6,6 +6,7 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
+find_package(Threads REQUIRED)
 
 file(GLOB CORE CONFIGURE_DEPENDS src/rules/*.cpp src/ai/*.cpp)
 add_library(core ${CORE})
@@ -16,7 +17,7 @@ set_target_properties(quoridor PROPERTIES AUTOMOC ON)
 target_link_libraries(quoridor PRIVATE core Qt6::Widgets)
 
 add_executable(experiments src/experiments/main.cpp)
-target_link_libraries(experiments PRIVATE core)
+target_link_libraries(experiments PRIVATE core Threads::Threads)
 
 enable_testing()
 foreach(i RANGE 1 5)

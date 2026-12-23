@@ -41,6 +41,7 @@ public:
     void recordCutoff(const Move& m, int depth, int ply);
 private:
     Move killers[64][2] = {};
+    bool killerValid[64][2] = {};
     int history[3][9][9] = {};
 };
 namespace CandidateWalls { std::vector<Move> generate(const GameState& s); }
