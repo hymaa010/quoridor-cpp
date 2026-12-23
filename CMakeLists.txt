@@ -20,8 +20,22 @@ add_executable(experiments src/experiments/main.cpp)
 target_link_libraries(experiments PRIVATE core Threads::Threads)
 
 enable_testing()
-foreach(i RANGE 1 5)
-  add_executable(test_m${i} tests/test_m${i}.cpp)
-  target_link_libraries(test_m${i} PRIVATE core)
-  add_test(NAME m${i} COMMAND test_m${i})
-endforeach()
+add_executable(test_rules tests/test_rules.cpp)
+target_link_libraries(test_rules PRIVATE core)
+add_test(NAME rules COMMAND test_rules)
+
+add_executable(test_gui tests/test_gui.cpp)
+target_link_libraries(test_gui PRIVATE core)
+add_test(NAME gui COMMAND test_gui)
+
+add_executable(test_ai tests/test_ai.cpp)
+target_link_libraries(test_ai PRIVATE core)
+add_test(NAME ai COMMAND test_ai)
+
+add_executable(test_search tests/test_search.cpp)
+target_link_libraries(test_search PRIVATE core)
+add_test(NAME search COMMAND test_search)
+
+add_executable(test_search_optimizations tests/test_search_optimizations.cpp)
+target_link_libraries(test_search_optimizations PRIVATE core)
+add_test(NAME search_optimizations COMMAND test_search_optimizations)

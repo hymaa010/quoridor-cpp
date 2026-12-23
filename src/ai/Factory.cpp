@@ -1,4 +1,3 @@
-// SHARED
 #include "AI.h"
 
 std::unique_ptr<Player> makePlayer(Level l) {

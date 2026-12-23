@@ -1,5 +1,5 @@
 #pragma once
-// SHARED (complete, do not edit). Board data and apply/undo. Legality lives in Rules. Row 0 is the top.
+// Board state and move undo data. Row 0 is the top.
 #include <array>
 #include <vector>
 

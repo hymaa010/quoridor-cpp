@@ -1,4 +1,3 @@
-// SHARED
 #include "GameController.h"
 #include "rules/Rules.h"
 

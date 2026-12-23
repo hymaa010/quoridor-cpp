@@ -1,5 +1,5 @@
 #pragma once
-// SHARED AI header. Keep public signatures stable; members edit only their .cpp (see README).
+// Player interfaces and search helpers.
 #include "core/GameState.h"
 #include <chrono>
 #include <cstdint>
@@ -24,7 +24,7 @@ constexpr int WIN = 1000000;
 int evaluate(const GameState& s, int player);   // higher is better for player
 }
 
-// ---- MEMBER 5: speed-ups (used by Search.cpp) ----
+// Search optimizations.
 namespace Zobrist { std::uint64_t hash(const GameState& s); }
 enum class Bound { Exact, Lower, Upper };
 struct TTEntry { std::uint64_t key = 0; int depth = -1, score = 0; Bound bound = Bound::Exact; Move best; };
@@ -47,19 +47,19 @@ private:
 namespace CandidateWalls { std::vector<Move> generate(const GameState& s); }
 
 // ---- Player types ----
-struct RandomPlayer : Player {   // M3
+struct RandomPlayer : Player {
     Move chooseMove(GameState, const std::vector<GameState>&, Clock::time_point) override;
     std::mt19937 rng{std::random_device{}()};
 };
-struct GreedyPlayer : Player {   // M3
+struct GreedyPlayer : Player {
     Move chooseMove(GameState, const std::vector<GameState>&, Clock::time_point) override;
 };
-struct MinimaxPlayer : Player {  // M4
+struct MinimaxPlayer : Player {
     Move chooseMove(GameState, const std::vector<GameState>&, Clock::time_point) override;
     SearchStats stats;
     int depth = 3;
 };
-struct HardPlayer : Player {     // M4
+struct HardPlayer : Player {
     Move chooseMove(GameState, const std::vector<GameState>&, Clock::time_point) override;
     SearchStats stats;
     bool useTable = true, useCandidateWalls = true;

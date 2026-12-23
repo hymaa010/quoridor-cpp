@@ -1,5 +1,3 @@
-// MEMBER 2. CTest links only core. Linking Qt Widgets and the GUI objects
-// additionally exercises the real window and controller through mouse events.
 #include "rules/Rules.h"
 #include <algorithm>
 #include <iostream>
@@ -20,7 +18,7 @@ namespace {
 // Keep checks active in the project's default Release build.
 #define CHECK(condition) do { \
     if (!(condition)) { \
-        std::cerr << "Member 2 check failed at line " << __LINE__ << ": " #condition << '\n'; \
+        std::cerr << "GUI check failed at line " << __LINE__ << ": " #condition << '\n'; \
         return false; \
     } \
 } while (false)

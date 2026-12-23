@@ -1,5 +1,4 @@
-// MEMBER 5: hashing, transposition table, move ordering, candidate walls.
-// Edit only this file for M5 work.
+// Hashing, transposition-table support, move ordering, and candidate walls.
 #include "AI.h"
 #include "rules/Rules.h"
 #include <algorithm>

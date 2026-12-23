@@ -1,4 +1,3 @@
-// MEMBER 2
 #include "MainWindow.h"
 #include "BoardWidget.h"
 #include <QComboBox>

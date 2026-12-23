@@ -1,4 +1,4 @@
-// MEMBER 4 tests.
+// Search and hard-AI regression tests.
 #include "ai/AI.h"
 #include "rules/Rules.h"
 #include <cassert>
@@ -243,6 +243,6 @@ int main() {
     testStatsAndDepth();
     testDeadlineAndHistory();
     testFactory();
-    std::cout << "All Member 4 tests passed.\n";
+    std::cout << "All search tests passed.\n";
     return 0;
 }

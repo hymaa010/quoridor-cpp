@@ -1,5 +1,4 @@
 #pragma once
-// MEMBER 2
 #include <QMainWindow>
 #include <optional>
 

@@ -1,5 +1,5 @@
 #pragma once
-// SHARED. Naive stand-in so everyone can run code before Rules is written. Ignores walls and jumps.
+// Legacy pawn-move approximation; active game rules are implemented in Rules.cpp.
 #include "GameState.h"
 #include <cstdlib>
 

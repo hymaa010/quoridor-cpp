@@ -1,5 +1,4 @@
-// MEMBER 4: minimax and hard (alpha-beta) search.
-// Edit only this file for M4 work. Uses Evaluator + M5 speed-ups via AI.h.
+// Minimax and iterative-deepening alpha-beta search.
 #include "AI.h"
 #include "rules/Rules.h"
 #include <algorithm>

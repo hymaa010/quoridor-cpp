@@ -1,5 +1,5 @@
 #pragma once
-// SHARED. Turn flow and background AI.
+// Coordinates turns and background AI requests.
 #include "ai/AI.h"
 #include <QObject>
 #include <QThread>

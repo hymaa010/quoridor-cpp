@@ -1,4 +1,3 @@
-// MEMBER 2
 #include "BoardWidget.h"
 #include "rules/Rules.h"
 #include <QLinearGradient>

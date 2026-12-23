@@ -1,5 +1,4 @@
 #pragma once
-// MEMBER 2
 #include "GameController.h"
 #include <QWidget>
 #include <optional>
